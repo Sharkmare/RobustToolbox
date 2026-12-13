@@ -35,7 +35,7 @@
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.ObjectPool" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Primitives" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.ILVerification" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.ILVerification" Version="10.0.0" />
     <PackageVersion Include="Microsoft.IO.RecyclableMemoryStream" Version="3.0.1" />
     <PackageVersion Include="Microsoft.NET.ILLink.Tasks" Version="11.0.1" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
